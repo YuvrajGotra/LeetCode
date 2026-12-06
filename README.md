@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/YuvrajGotra/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/YuvrajGotra/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/YuvrajGotra/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/YuvrajGotra/LeetCode/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/YuvrajGotra/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/YuvrajGotra/LeetCode/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/YuvrajGotra/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/YuvrajGotra/LeetCode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/YuvrajGotra/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0100-same-tree) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/YuvrajGotra/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/YuvrajGotra/LeetCode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/YuvrajGotra/LeetCode/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/YuvrajGotra/LeetCode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/YuvrajGotra/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/YuvrajGotra/LeetCode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/YuvrajGotra/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -773,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/YuvrajGotra/LeetCode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/YuvrajGotra/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/YuvrajGotra/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/YuvrajGotra/LeetCode/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/YuvrajGotra/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/YuvrajGotra/LeetCode/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/YuvrajGotra/LeetCode/tree/master/0113-path-sum-ii) |
@@ -804,6 +808,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/YuvrajGotra/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/YuvrajGotra/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/YuvrajGotra/LeetCode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/YuvrajGotra/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/YuvrajGotra/LeetCode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/YuvrajGotra/LeetCode/tree/master/0542-01-matrix) |
