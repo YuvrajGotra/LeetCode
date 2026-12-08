@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/YuvrajGotra/LeetCode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/YuvrajGotra/LeetCode/tree/master/0733-flood-fill) |
+| [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/YuvrajGotra/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0897-increasing-order-search-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/YuvrajGotra/LeetCode/tree/master/0938-range-sum-of-bst) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/YuvrajGotra/LeetCode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/YuvrajGotra/LeetCode/tree/master/0733-flood-fill) |
+| [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/YuvrajGotra/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/YuvrajGotra/LeetCode/tree/master/0993-cousins-in-binary-tree) |
@@ -895,6 +897,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/YuvrajGotra/LeetCode/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/YuvrajGotra/LeetCode/tree/master/0841-keys-and-rooms) |
 ## Union-Find
 |  |
@@ -1010,4 +1013,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/YuvrajGotra/LeetCode/tree/master/0175-combine-two-tables) |
+## Topological Sort
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
