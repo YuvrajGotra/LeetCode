@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/YuvrajGotra/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/YuvrajGotra/LeetCode/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/YuvrajGotra/LeetCode/tree/master/0491-non-decreasing-subsequences) |
+| [0494-target-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0494-target-sum) |
 | [0500-keyboard-row](https://github.com/YuvrajGotra/LeetCode/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/YuvrajGotra/LeetCode/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0523-continuous-subarray-sum) |
@@ -614,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/YuvrajGotra/LeetCode/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/YuvrajGotra/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/YuvrajGotra/LeetCode/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/YuvrajGotra/LeetCode/tree/master/0509-fibonacci-number) |
 | [0526-beautiful-arrangement](https://github.com/YuvrajGotra/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/YuvrajGotra/LeetCode/tree/master/0542-01-matrix) |
@@ -793,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/YuvrajGotra/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0401-binary-watch](https://github.com/YuvrajGotra/LeetCode/tree/master/0401-binary-watch) |
 | [0491-non-decreasing-subsequences](https://github.com/YuvrajGotra/LeetCode/tree/master/0491-non-decreasing-subsequences) |
+| [0494-target-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/YuvrajGotra/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/YuvrajGotra/LeetCode/tree/master/0784-letter-case-permutation) |
 | [1079-letter-tile-possibilities](https://github.com/YuvrajGotra/LeetCode/tree/master/1079-letter-tile-possibilities) |
@@ -1032,4 +1035,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/YuvrajGotra/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
