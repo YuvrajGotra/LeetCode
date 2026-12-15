@@ -1,30 +1,29 @@
 class Solution {
     public boolean validPath(int n, int[][] edges, int source, int destination) {
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
+        List<List<Integer>> res = new ArrayList<>();
 
         for(int i = 0; i < n; i++) {
-            adj.add(new ArrayList<>());
+            res.add(new ArrayList<>());
         }
 
         for(int[] edge: edges) {
             int u = edge[0];
             int v = edge[1];
 
-            adj.get(u).add(v);
-            adj.get(v).add(u);
+            res.get(u).add(v);
+            res.get(v).add(u);
         }
 
         Queue<Integer> q = new LinkedList<>();
-        boolean[] vis = new boolean[adj.size()];
         q.add(source);
+        boolean[] vis = new boolean[n];
         vis[source] = true;
 
         while(!q.isEmpty()) {
             int node = q.poll();
-            vis[node] = true;
             if(node == destination) return true;
 
-            for(int it: adj.get(node)) {
+            for(int it: res.get(node)) {
                 if(!vis[it]) {
                     vis[it] = true;
                     q.add(it);
