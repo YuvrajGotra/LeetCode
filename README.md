@@ -491,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/YuvrajGotra/LeetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/YuvrajGotra/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/YuvrajGotra/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/YuvrajGotra/LeetCode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/YuvrajGotra/LeetCode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/YuvrajGotra/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0382-linked-list-random-node](https://github.com/YuvrajGotra/LeetCode/tree/master/0382-linked-list-random-node) |
@@ -1048,4 +1049,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/YuvrajGotra/LeetCode/tree/master/0494-target-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/YuvrajGotra/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
